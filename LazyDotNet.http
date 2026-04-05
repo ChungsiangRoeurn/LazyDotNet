@@ -1,0 +1,6 @@
+@LazyDotNet_HostAddress = http://localhost:5135
+
+GET {{LazyDotNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
