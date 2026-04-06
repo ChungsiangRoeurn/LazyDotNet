@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/chungsiang/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj": {}
+    "/home/chungsiangroeurn/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj": {}
   },
   "projects": {
-    "/home/chungsiang/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj": {
+    "/home/chungsiangroeurn/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chungsiang/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj",
+        "projectUniqueName": "/home/chungsiangroeurn/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj",
         "projectName": "GameStore.Api",
-        "projectPath": "/home/chungsiang/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj",
-        "packagesPath": "/home/chungsiang/.nuget/packages/",
-        "outputPath": "/home/chungsiang/dev/LazyDotNet/GameStore.Api/obj/",
+        "projectPath": "/home/chungsiangroeurn/dev/LazyDotNet/GameStore.Api/GameStore.Api.csproj",
+        "packagesPath": "/home/chungsiangroeurn/.nuget/packages/",
+        "outputPath": "/home/chungsiangroeurn/dev/LazyDotNet/GameStore.Api/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/chungsiang/.nuget/NuGet/NuGet.Config"
+          "/home/chungsiangroeurn/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/home/chungsiangroeurn/.dotnet/sdk/8.0.419/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
